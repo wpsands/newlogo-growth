@@ -10,15 +10,15 @@ If a tool would help and the user has not said where it is, ask once whether the
 
 Before running a tool, read the README in the user's tools folder for how to run it, and ask the user before the first run.
 
-## ai_probe.py: what AI assistants say
+## The AI-answer probe: what AI assistants say
 
-Asks Claude, ChatGPT, Perplexity and Gemini the buyer questions with web search on, several runs each, and reports per assistant whether the company is named in a majority of runs, its rank among named vendors, the sentence that describes it and the sources cited. Which accounts it uses is set up by the user, as that README describes.
+Asks Claude, ChatGPT, Perplexity and Gemini the buyer questions with search turned on, several runs each, and reports per assistant whether the company is named in a majority of runs, its rank among named vendors, the sentence that describes it and the sources cited. Which accounts it uses is set up by the user, as that README describes.
 
 Give it the company name, its other names, three to five competitors, a file with the five buyer questions one per line, three runs, and an output file in the run's notes. Run one question once first as a smoke test. Report which assistants ran, by which route, and which were skipped, and run only the assistants the user chose for this run.
 
 **Fallback.** Use a connected `~~AI visibility` tool (CONNECTORS.md). If there is none, use search-engine results for the same questions and label those findings `directional`. Never answer a buyer question from your own training knowledge as a stand-in for an assistant. If nothing can be queried, score the surface `needs data`.
 
-## crm_profile.py: reading CRM exports
+## The CRM profiler: reading CRM exports
 
 Profiles CRM opportunity exports: what each file holds, whether the files agree, where the closed definition changed, and win rates by team, segment, source and partner inside one consistent window, with counts and intervals.
 

@@ -15,7 +15,7 @@ These rules govern every audit and every experiment this plugin produces. When a
 
 ## Evidence guardrails
 
-- **Cite every claim.** Each finding carries the URL, screenshot reference, query, or data source it rests on, plus the date observed. No citation, no claim.
+- **Cite every claim.** Each finding carries the source page, screenshot reference, query, or data source it rests on, plus the date observed. No citation, no claim.
 - **No invented numbers.** Never invent a metric, benchmark or conversion rate. A benchmark requires a named source. When a number is unknown, say "unknown" and name the data that would answer it.
 - **Separate observed from inferred.** Label each finding with the five status labels in scoring.md: `observed`, `inferred`, `supplied`, `directional`, `needs data`.
 - **Counts beside every rate, and a minimum sample.** A percentage never appears without its counts. A rate from fewer than 30 cases is `directional` and cannot carry a segment choice or a priority on its own.
@@ -25,7 +25,7 @@ These rules govern every audit and every experiment this plugin produces. When a
 - **Independent second pass.** Before delivering, the draft is checked by the `verifier` agent, which works from the raw evidence without the analysis notes and tests method as well as arithmetic. Without subagents, do the check in a separate pass and write new checks instead of rereading the old ones. Drop or downgrade anything that does not survive. An insight that does not hold up when checked twice is noise.
 - **Confirm tool metadata against the raw source.** Scrapers can report tags, redirects or text that the live page does not serve. Before using a finding that rests on page metadata (robots tags, canonical, structured data, form fields), fetch the raw page or headers and confirm it.
 - **Repeat stochastic probes.** AI-answer checks vary between runs. Run each prompt at least three times and report only what appears in the consensus.
-- **Public data first.** Assume the user has only a company URL. The audit must stand on public evidence. Supplied data (CRM, analytics, earlier audits) sharpens findings when the user provides it and is labeled `supplied`.
+- **Public data first.** Assume the user has only a company website. The audit must stand on public evidence. Supplied data (CRM, analytics, earlier audits) sharpens findings when the user provides it and is labeled `supplied`.
 - **Back plays with outside evidence.** Each play cites at least one credible, data-based third-party source for why its mechanism works (analyst, consultancy, academic or public data; vendor research labeled as such). Follow evidence.md. If none exists, say so.
 - **State tool coverage up front.** If SEO, AI-visibility or enrichment tools are unavailable, say so at the top of the output and label the affected findings `directional`.
 - **Observe only.** Do not submit forms, start trials, make purchases, create accounts or contact anyone at the target company unless the user explicitly authorizes a specific test.

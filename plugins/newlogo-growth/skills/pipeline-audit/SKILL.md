@@ -1,13 +1,13 @@
 ---
 name: pipeline-audit
-description: Audits a B2B SaaS company's pipeline system from public data, from seed to enterprise. Works top-down through ICP, audiences, messaging, offers, motion and measurement, scores each layer, ranks 3 to 5 priorities by pipeline effect, and turns each into a multi-step play (segment, personas, trigger, offer, if-then branches) backed by verified third-party research. Produces a one-page pipeline teardown and a full report. Use when the user says "audit {company or URL}", "pipeline audit", "where is {company} leaking pipeline", "teardown of {company}", "GTM audit", "why isn't {company} generating pipeline", or wants a one-pager to send a hiring manager or founder.
+description: Audits a B2B SaaS company's pipeline system from public data, from seed to enterprise. Works top-down through ICP, audiences, messaging, offers, motion and measurement, scores each layer, ranks 3 to 5 priorities by pipeline effect, and turns each into a multi-step play (segment, personas, trigger, offer, if-then branches) backed by verified third-party research. Produces a one-page pipeline teardown and a full report. Use when the user says "audit {company or website}", "pipeline audit", "where is {company} leaking pipeline", "teardown of {company}", "GTM audit", "why isn't {company} generating pipeline", or wants a one-pager to send a hiring manager or founder.
 ---
 
 # Pipeline audit
 
 Audit a B2B SaaS company's ability to create new-logo pipeline. Work strategy first: ICP, audiences, messaging and offers before motion and channels. Every finding cites evidence; every priority names its pipeline effect and ends in a play; every play cites third-party evidence for its mechanism.
 
-Assume the user has only a company URL. The audit must stand on public evidence.
+Assume the user has only a company website. The audit must stand on public evidence.
 
 ## Load the method
 
@@ -27,13 +27,13 @@ Read these before starting and follow them throughout:
 
 Collect, asking only for what is missing:
 
-1. **Company** name and primary URL. Required.
+1. **Company** name and main website. Required.
 2. **Scope**: the whole company, or one motion or business line (for example a self-serve store or an enterprise product).
 3. **Output**: teardown, full report, or both. Default to both.
 4. **Supplied data** (optional): CRM, analytics or ad exports, a sales deck, outbound samples, an earlier audit, or a connected `~~CRM` / `~~analytics` tool. Use only what the user provides in this run, and label it `supplied`. If the user offers CRM data or asks what to pull, give them the report list in crm-reports.md (four required reports, three optional, the rules for every report and the five questions for sales operations) before they export anything.
 5. **Context** (optional): the stated ICP, known competitors, what the user already suspects.
 
-Do not ask more than one round of questions. If the user gives only a URL, proceed with public data, whole company, both outputs.
+Do not ask more than one round of questions. If the user gives only a website, proceed with public data, whole company, both outputs.
 
 ## Workflow
 
@@ -52,7 +52,7 @@ Run the three researchers in parallel when the environment supports subagents, e
 Without subagents, work the same checks in layer order. Either way, record raw observations with source and date before interpreting them, and look for a public signal (layers.md) before marking anything `needs data`.
 
 ### 3. Write findings
-Convert observations into findings using the format in scoring.md. Label each `observed`, `inferred`, `needs data` or `supplied`. Identify root causes. Give every finding a size with counts, or "not sized" (scoring.md). Put counts beside every rate and treat rates under the minimum sample as `directional`. If CRM exports are supplied, profile them first (the optional `crm_profile.py` tool in tools.md if the user has it) and work through the checks in layers.md ("Reading CRM exports") before computing any rate; state the analysis window and team scope on every `supplied` finding. Record what changed in the last 12 months (layers.md).
+Convert observations into findings using the format in scoring.md. Label each `observed`, `inferred`, `needs data` or `supplied`. Identify root causes. Give every finding a size with counts, or "not sized" (scoring.md). Put counts beside every rate and treat rates under the minimum sample as `directional`. If CRM exports are supplied, profile them first (the optional CRM profiler in tools.md if the user has it) and work through the checks in layers.md ("Reading CRM exports") before computing any rate; state the analysis window and team scope on every `supplied` finding. Record what changed in the last 12 months (layers.md).
 
 ### 4. Score layers
 Score each layer with the anchors in layers.md, citing finding IDs. Score each layer on its own findings. Upstream gating sets the order of priorities, not the scores.
@@ -72,7 +72,7 @@ Give each full play its test block (plays.md). In the audit, the test block is t
 ### 9. Verify
 Run the `verifier` agent on the draft. Give it the draft, the raw captures folder and the paths of any supplied data files. Do not give it the researchers' notes or your analysis scripts. Fix everything it lists under Must fix, and fix or label everything under Should fix. Without subagents, do the same checks yourself in a separate pass, writing new checks instead of rereading the old ones. The check covers:
 - Re-open the source for each finding where possible. Drop or downgrade anything that does not hold.
-- Recheck metadata findings (tags, form settings, link targets) against the raw file.
+- Recheck metadata findings (tags, form settings, where buttons and forms lead) against the raw file.
 - Re-open each third-party citation and confirm the quote and year.
 - Recompute every total and percentage.
 - For `supplied` CRM findings, confirm that every rate uses the stated window and team scope, that no comparison mixes exports whose totals differ, and that each claimed field or record problem survives the report's own filters.

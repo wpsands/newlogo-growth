@@ -61,7 +61,7 @@ Company-owned (5):
 5. Paid search ads and their landing pages (`~~SEO tool` paid research, or the Google Ads Transparency Center)
 
 Third-party (5):
-6. AI and search answers to five buyer questions in the category (the optional `ai_probe.py` tool or `~~AI visibility`; see tools.md). Run each prompt 3+ times; report consensus only. Search-engine results alone are `directional`.
+6. AI and search answers to five buyer questions in the category (the optional AI-answer probe or `~~AI visibility`; see tools.md). Run each prompt 3+ times; report consensus only. Search-engine results alone are `directional`.
 7. Review sites: G2, Gartner Peer Insights or TrustRadius, whichever the category uses; category placement and recent review language
 8. Comparison and "alternatives" pages that rank for the company's name or category, including competitors' own comparison pages
 9. Wikipedia and Crunchbase
@@ -187,7 +187,7 @@ Choose channels last. A channel is justified only by the audience it reaches and
 
 ## Public signals that stand in for private data
 
-Most users run this plugin with a company URL and nothing else. Before marking a check `needs data`, look for a public signal that answers part of it. Name the signal and its limits in the finding.
+Most users run this plugin with a company website and nothing else. Before marking a check `needs data`, look for a public signal that answers part of it. Name the signal and its limits in the finding.
 
 | Question | Public signal |
 |---|---|
@@ -212,7 +212,7 @@ CRM, analytics or ad exports, sales decks and earlier audits are optional. Use t
 
 Which reports to ask for, with fields and filters, is in crm-reports.md. Hand that list to the user when they offer CRM data.
 
-Profile the exports first, with the optional `crm_profile.py` tool if the user has it, or by working through the checks below yourself (tools.md). The profile gives the inventory, the reconciliation between files, outcomes by quarter, the definition break and analysis window, the standard cuts with counts and intervals, the loss mix, buyer-role and stage tables, and open pipeline. Use its tables as the source for `supplied` findings, add further cuts only inside its window, and keep its output with the run's notes. Leave out teams outside the audit's scope, and use the start date sales operations gives if it marks a change in practice better than the data does.
+Profile the exports first, with the optional CRM profiler if the user has it, or by working through the checks below yourself (tools.md). The profile gives the inventory, the reconciliation between files, outcomes by quarter, the definition break and analysis window, the standard cuts with counts and intervals, the loss mix, buyer-role and stage tables, and open pipeline. Use its tables as the source for `supplied` findings, add further cuts only inside its window, and keep its output with the run's notes. Leave out teams outside the audit's scope, and use the start date sales operations gives if it marks a change in practice better than the data does.
 
 The tool covers the checks below. Read them anyway: they say what each table is for and what to do when a check fails. A rate that skips them is not ready for a finding.
 

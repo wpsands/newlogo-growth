@@ -29,7 +29,7 @@ Do not use: undated statistics, figures with no reachable source, listicles that
 
 In a play or priority: `[E-07]` for a library entry, or a full inline citation:
 
-`Gartner, "The B2B Buying Journey", 2024, {link to the page opened}, checked 2026-11-15 (analyst, public summary)`
+`Gartner, "The B2B Buying Journey", 2024, {the page opened}, checked 2026-11-15 (analyst, public summary)`
 
 In the report's Sources section, list every third-party citation with its type label.
 
@@ -37,7 +37,7 @@ In the report's Sources section, list every third-party citation with its type l
 
 Verified entries follow. Each was opened on the date shown. Re-check anything older than 12 months before using it in a client deliverable.
 
-Library verified 2026-11-15. Sample, method and survey dates are in the notes under each table. Type labels follow the list above; vendor-own entries are written about the vendor's own market. Each entry names its publisher and exact title; find the page by searching for that title on the publisher's site, open it, and put the link in the citation.
+Library verified 2026-11-15. Sample, method and survey dates are in the notes under each table. Type labels follow the list above; vendor-own entries are written about the vendor's own market. Each entry names its publisher and exact title; find the page by searching for that title on the publisher's site, open it, and cite that page.
 
 ### 1. B2B buying behavior
 
@@ -75,7 +75,7 @@ Sample and method notes:
 
 | ID | Claim | Quote | Source (publisher, title, year) | Type | Primary or secondary | Access |
 |---|---|---|---|---|---|---|
-| E-07 | Content tailored to the whole buying group (not the individual) is linked to better deal outcomes. | "when buyers experience buying group relevance, they are three times more likely to report a high-quality deal." | Gartner, "Gartner Sales Survey Finds 74% of B2B Buyer Teams Demonstrate 'Unhealthy Conflict' During The Decision Process", 2025 | Analyst | Primary | Open |
+| E-07 | Content tailored to the whole buying group (not the individual) goes with better deal outcomes. | "when buyers experience buying group relevance, they are three times more likely to report a high-quality deal." | Gartner, "Gartner Sales Survey Finds 74% of B2B Buyer Teams Demonstrate 'Unhealthy Conflict' During The Decision Process", 2025 | Analyst | Primary | Open |
 | E-08 | B2B companies combining personalization with gen AI are more likely to gain share. | "data-driven commercial teams that blend personalized customer experiences with gen AI are 1.7 times more likely to increase market share" | McKinsey & Company, "Five fundamental truths: How B2B winners keep growing" (B2B Pulse 2024), 2024 | Consultancy | Primary | Open |
 | E-09 | Irrelevant outreach drives buyers away. | "73% of B2B buyers actively avoid suppliers who send irrelevant outreach." | Gartner, "Gartner Sales Survey Finds 61% of B2B Buyers Prefer a Rep-Free Buying Experience", 2025 | Analyst | Primary | Open |
 
@@ -169,7 +169,7 @@ Sample and method notes:
 | E-27 | Companies with a strong brand strategy more often exceed growth goals. | "Companies with a strong brand strategy are 2x more likely to exceed their growth goals" | Gartner, "Gartner Marketing Survey Finds 84% of Companies Are Stuck in a 'Brand Doom Loop'", 2026 | Analyst | Primary | Open |
 
 Sample and method notes:
-- E-26: 632 B2B buyers, August to September 2024. Gartner analyst in the release links inconsistency to mistrust; the release does not measure that effect.
+- E-26: 632 B2B buyers, August to September 2024. Gartner analyst in the release ties inconsistency to mistrust; the release does not measure that effect.
 - E-27: 426 senior marketing leaders, September to October 2025. Self-reported by marketers; correlational.
 - See also E-04 (95-5: memory-based buying) and E-18 (86% of enterprise buyers shortlisted a product they already knew).
 
@@ -196,7 +196,7 @@ Sample and method notes:
 |---|---|
 | Binet & Field (LinkedIn B2B Institute / IPA, 2019) "46% brand / 54% activation" | Could not open a primary that states 46/54 (LinkedIn PDF returned unreadable binary; The Drum page returned empty). The Forrester summary that did open says a "roughly 50:50 mix". |
 | Forrester "89% of B2B buyers have adopted genAI" (2024) | Only seen in a search snippet of a client-only Forrester report. |
-| Gartner "6 to 10 stakeholders", "77% rated purchase extremely complex", "75% prefer rep-free" (Gartner insight pages) | Gartner insight URLs redirected to a marketing landing page; text not opened. Newer Gartner press releases (E-02, E-03, E-10) cover the same topics. |
+| Gartner "6 to 10 stakeholders", "77% rated purchase extremely complex", "75% prefer rep-free" (Gartner insight pages) | Gartner insight pages redirected to a marketing landing page; text not opened. Newer Gartner press releases (E-02, E-03, E-10) cover the same topics. |
 | CEB / Google / Motista "86% of B2B buyers see no real difference between suppliers" | No primary found; only blogs. |
 | CEB / Google "57% of the purchase decision is complete before talking to sales" | Verified in the 2012 Google/CEB PDF ("nearly 60%", survey data from 2011, 1,500 customers of 22 suppliers) but excluded as dated and superseded by E-01 to E-03. |
 | Artemis GTM Speed-to-Lead Benchmark 2026 (42-hour median, 21% vs 2.3% conversion) | Vendor page not opened directly; the secondary that reviewed it reports the sample stated as both 1,247 and 127 companies and an ROI figure that does not reproduce. |

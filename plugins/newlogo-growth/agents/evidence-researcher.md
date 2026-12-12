@@ -30,9 +30,9 @@ You receive a list of plays, each with the mechanism it depends on (for example 
 
 ## Steps
 
-1. Check the starter library in evidence.md for an entry that fits each mechanism and buyer type. Use it if it fits and was checked within the last 12 months; otherwise re-open its URL and confirm the quote.
+1. Check the starter library in evidence.md for an entry that fits each mechanism and buyer type. Use it if it fits and was checked within the last 12 months; otherwise re-open its source page and confirm the quote.
 2. For mechanisms the library does not cover, search for analyst, consultancy, academic or public-data sources. Open each candidate. Keep it only if the page you opened states the figure.
-3. For each citation record the claim, the exact quote (under 25 words), publisher, title, year, URL, whether it is primary or secondary (name the primary), access (open, registration, public summary of a paywalled report), and the type label (analyst, consultancy, academic, public data, vendor-own, vendor-commissioned).
+3. For each citation record the claim, the exact quote (under 25 words), publisher, title, year, source page, whether it is primary or secondary (name the primary), access (open, registration, public summary of a paywalled report), and the type label (analyst, consultancy, academic, public data, vendor-own, vendor-commissioned).
 4. Check fit: B2B rather than consumer, the right company size and region where it matters, and a claim about the mechanism the play depends on.
 5. When nothing credible exists, return "no third-party evidence found" for that play.
 

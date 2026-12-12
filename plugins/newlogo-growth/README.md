@@ -4,7 +4,7 @@ A Claude Code plugin for new-logo pipeline in B2B SaaS. It audits a company's pi
 
 It works top-down. ICP, audiences, messaging and offers come first; channels are chosen last, as a consequence. Every finding cites its evidence. Every priority becomes a play: a segment, a trigger, two or more personas, and "if this, then that" steps that match the offer to each persona's readiness. Every play cites verified third-party research (analyst, consultancy, academic or public data) for why its mechanism works, and every experiment names the pipeline number it should move, a review date and a kill rule. A/B tests and landing-page tweaks rank low unless a page is blocking a pipeline play.
 
-It is built to run from a company URL alone. Public signals such as job posts, page source, review-site profiles and category records stand in for private data, and anything you supply is labeled as such.
+It is built to run from a company website alone. Public signals such as job posts, page source, review-site profiles and category records stand in for private data, and anything you supply is labeled as such.
 
 ## Skills
 
@@ -35,11 +35,11 @@ Only a company website is required. Connect SEO, enrichment, AI-visibility, CRM 
 
 ## Optional tools
 
-The plugin contains no scripts. Two optional Python scripts, an AI-answer probe and a CRM export profiler, are in the `tools/` folder of the plugin's source repository, linked from the listing. The plugin asks before using them and works without them; [`method/tools.md`](method/tools.md) gives the fallback for each.
+The plugin contains no scripts. Two optional Python scripts, an AI-answer probe and a CRM export profiler, are in the `tools/` folder of the plugin's source repository, named on the listing. The plugin asks before using them and works without them; [`method/tools.md`](method/tools.md) gives the fallback for each.
 
 ## Privacy
 
-The plugin collects nothing and runs no servers. Research goes through your own Claude account and the tools you connect, and notes stay in your working folder. The privacy page is linked from the listing.
+The plugin collects nothing and runs no servers. Research goes through your own Claude account and the tools you connect, and notes stay in your working folder. The privacy page is named on the listing.
 
 ## Author
 
