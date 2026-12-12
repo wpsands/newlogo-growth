@@ -18,6 +18,12 @@ python3 tests/test_score.py
 
 Run both before every release.
 
+```bash
+python3 tests/test_directory_text.py
+```
+
+This one checks the plugin folder against the Claude plugin directory's text policy: no web addresses, domains or email addresses, no install or download steps, shell commands, package managers, environment variables, settings-file names, hook names or command-line options. Link fields in `plugin.json` are allowed. Version 0.3.1 was refused for this text, so run it before every release too. Source links for the evidence library live in `docs/evidence-sources.md`, outside the plugin.
+
 ## 2. Verifier test
 
 This checks the `verifier` agent. `tests/verifier/case-01/draft.md` is an audit of a fictional company with eleven planted mistakes and four correct findings. The verifier passes when it reports every planted mistake against the right finding or play ID and does not list a correct finding under Must fix. The answer key is `tests/verifier/case-01/expected.json`.

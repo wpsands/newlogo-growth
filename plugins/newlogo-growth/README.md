@@ -10,7 +10,7 @@ It is built to run from a company URL alone. Public signals such as job posts, p
 
 | Skill | Ask it | You get |
 |---|---|---|
-| `pipeline-audit` | "Audit outreach.io" or "One-page teardown of outreach.io" | A one-page teardown and a full report: layer scores, cited findings, 3 to 5 priorities, one play per priority with third-party evidence, draft experiments. |
+| `pipeline-audit` | "Audit Outreach" or "One-page teardown of Outreach" | A one-page teardown and a full report: layer scores, cited findings, 3 to 5 priorities, one play per priority with third-party evidence, draft experiments. |
 | `pipeline-experiments` | "What should Acme run next quarter?" | Plays and a ranked backlog of 3 to 5 pipeline experiments, with evidence and a 90-day calendar. |
 
 Both follow the method in [`method/`](method/):
@@ -29,30 +29,21 @@ Both follow the method in [`method/`](method/):
 
 The audit runs four research agents, in parallel where the environment allows: `icp-offers-researcher`, `story-sync-researcher`, `motion-measurement-researcher` and `evidence-researcher`. A fifth, `verifier`, checks the draft independently before delivery: it works from the raw evidence without the analysis notes and tests the method behind each number. They live in [`agents/`](agents/).
 
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add wpsands/newlogo-growth
-/plugin install newlogo-growth@newlogo-growth
-```
-
 ## Data
 
-Only a company URL is required. Connect SEO, enrichment, AI-visibility, CRM or analytics tools for better coverage; see [CONNECTORS.md](CONNECTORS.md). To add CRM data, pull the reports listed in [`method/crm-reports.md`](method/crm-reports.md). Supplied data is used for that run only and never appears in a public output. Outside-in runs use public information only and never submit forms, start trials or contact the company.
+Only a company website is required. Connect SEO, enrichment, AI-visibility, CRM or analytics tools for better coverage; see [CONNECTORS.md](CONNECTORS.md). To add CRM data, pull the reports listed in [`method/crm-reports.md`](method/crm-reports.md). Supplied data is used for that run only and never appears in a public output. Outside-in runs use public information only and never submit forms, start trials or contact the company.
 
 ## Optional tools
 
-The plugin contains no scripts. Two optional Python scripts, an AI-answer probe and a CRM export profiler, are in the `tools/` folder of the [repository](https://github.com/wpsands/newlogo-growth). The plugin asks before using them and works without them; [`method/tools.md`](method/tools.md) gives the fallback for each.
+The plugin contains no scripts. Two optional Python scripts, an AI-answer probe and a CRM export profiler, are in the `tools/` folder of the plugin's source repository, linked from the listing. The plugin asks before using them and works without them; [`method/tools.md`](method/tools.md) gives the fallback for each.
 
 ## Privacy
 
-The plugin collects nothing and runs no servers. Research goes through your own Claude account and the tools you connect, and notes stay in your working folder. See the [privacy page](https://newlogogrowth.ai/privacy/).
+The plugin collects nothing and runs no servers. Research goes through your own Claude account and the tools you connect, and notes stay in your working folder. The privacy page is linked from the listing.
 
 ## Author
 
-Built by [Page Sands](https://sandsdx.com), SandsDX. Site: [newlogogrowth.ai](https://newlogogrowth.ai).
+Built by Page Sands, SandsDX.
 
 ## License
 

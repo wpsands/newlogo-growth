@@ -191,7 +191,7 @@ Most users run this plugin with a company URL and nothing else. Before marking a
 
 | Question | Public signal |
 |---|---|
-| Who actually buys | Case studies, review-site reviewer profiles (size, industry, role), customer logos enriched with `~~enrichment` or, without it, the employee ranges shown on LinkedIn company pages and Crunchbase, integration marketplace installs |
+| Who actually buys | Case studies, review-site reviewer profiles (size, industry, role), customer logos enriched with `~~enrichment` or, without it, the employee ranges shown on LinkedIn company pages and Crunchbase, integration marketplace listings and their user counts |
 | Which motion runs and how hard | Job posts (SDR, AE, ABM, partner, PLG growth roles and how many), territory or segment language in the posts |
 | What the measurement stack can see | Page source: tag manager, analytics, ad pixels, marketing automation, form provider, hidden form fields, intent or visitor identification scripts |
 | Where buyers meet the product | Reseller, marketplace and partner listings; who ranks for the buying queries |
@@ -212,7 +212,7 @@ CRM, analytics or ad exports, sales decks and earlier audits are optional. Use t
 
 Which reports to ask for, with fields and filters, is in crm-reports.md. Hand that list to the user when they offer CRM data.
 
-Profile the exports first, with the optional `crm_profile.py` tool if the user has it, or by working through the checks below yourself (tools.md). The profile gives the inventory, the reconciliation between files, outcomes by quarter, the definition break and analysis window, the standard cuts with counts and intervals, the loss mix, buyer-role and stage tables, and open pipeline. Use its tables as the source for `supplied` findings, add further cuts only inside its window, and keep its output with the run's notes. Pass `--exclude-team` for teams outside the audit's scope and `--window-start` if sales operations gives a better date for a change in practice.
+Profile the exports first, with the optional `crm_profile.py` tool if the user has it, or by working through the checks below yourself (tools.md). The profile gives the inventory, the reconciliation between files, outcomes by quarter, the definition break and analysis window, the standard cuts with counts and intervals, the loss mix, buyer-role and stage tables, and open pipeline. Use its tables as the source for `supplied` findings, add further cuts only inside its window, and keep its output with the run's notes. Leave out teams outside the audit's scope, and use the start date sales operations gives if it marks a change in practice better than the data does.
 
 The tool covers the checks below. Read them anyway: they say what each table is for and what to do when a check fails. A rate that skips them is not ready for a finding.
 
