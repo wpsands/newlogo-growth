@@ -5,7 +5,7 @@ description: |
 
   <example>
   Context: The pipeline-audit skill is collecting evidence.
-  user: "Audit acme.com"
+  user: "Audit Acme"
   assistant: "I'll run the story-sync-researcher agent to score acme's ten buyer-facing surfaces."
   <commentary>
   Layer 3 evidence is independent and runs in parallel with the other researchers.

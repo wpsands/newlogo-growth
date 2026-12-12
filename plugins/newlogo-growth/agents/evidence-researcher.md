@@ -5,7 +5,7 @@ description: |
 
   <example>
   Context: The pipeline-audit skill has drafted three plays.
-  user: "Audit acme.com"
+  user: "Audit Acme"
   assistant: "Plays are drafted. I'll run the evidence-researcher agent to back each one with verified third-party research."
   <commentary>
   Every play needs a verified citation for its mechanism before delivery.

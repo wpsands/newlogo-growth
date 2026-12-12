@@ -5,7 +5,7 @@ description: |
 
   <example>
   Context: The pipeline-audit skill has drafted findings, priorities and plays.
-  user: "Audit acme.com"
+  user: "Audit Acme"
   assistant: "The draft is ready. I'll run the verifier agent on it before delivering."
   <commentary>
   Every audit gets an independent check before delivery. The session that wrote the draft cannot see its own method errors.

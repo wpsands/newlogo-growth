@@ -5,7 +5,7 @@ description: |
 
   <example>
   Context: The pipeline-audit skill is collecting evidence.
-  user: "Audit acme.com"
+  user: "Audit Acme"
   assistant: "I'll run the motion-measurement-researcher agent for channels, routing and the tag stack."
   <commentary>
   Layers 5 and 6 are independent of the messaging and ICP research.
