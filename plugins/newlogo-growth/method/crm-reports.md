@@ -1,6 +1,6 @@
 # CRM reports to pull
 
-Use this when the user offers CRM data, or asks what to export. Hand them this list as written. The audit still runs from a URL alone; these reports turn `inferred` findings into measured ones and give every play a baseline.
+Use this when the user offers CRM data, or asks what to export. Hand them this list as written. The audit still runs from a website alone; these reports turn `inferred` findings into measured ones and give every play a baseline.
 
 Four reports are required for a useful read. Three more are optional. Ask for all of them in one request so the user makes one trip to sales operations.
 
@@ -71,7 +71,7 @@ The exports cannot answer these, and the audit needs them to read the data corre
 
 ## What happens with the files
 
-Profile the exports first (layers.md, "Reading CRM exports"; the optional `crm_profile.py` tool in tools.md does this in one step). The profile reports what each file contains, whether the files agree, where the closed definition changed, and the standard cuts inside one consistent window. Supplied data is used for this run only, is labeled `supplied` in the report, and never goes into a public output or the plugin directory.
+Profile the exports first (layers.md, "Reading CRM exports"; the optional CRM profiler in tools.md does this in one step). The profile reports what each file contains, whether the files agree, where the closed definition changed, and the standard cuts inside one consistent window. Supplied data is used for this run only, is labeled `supplied` in the report, and never goes into a public output or the plugin directory.
 
 ## If the user can pull only one report
 

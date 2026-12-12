@@ -21,8 +21,8 @@ Turn findings into 3 to 5 experiments that each test a strategic hypothesis and 
 
 Use whichever exist, in this order of preference:
 1. A pipeline audit from this conversation or a file produced by `pipeline-audit`.
-2. Findings, goals or a CRM or analytics export the user supplies. Profile the export first (layers.md, "Reading CRM exports", with the optional `crm_profile.py` tool in tools.md if the user has it) before using any rate from an export as a baseline. If the user asks what to pull, give them the list in crm-reports.md.
-3. A company URL alone: run a reduced profile and story-sync check first, or offer to run `pipeline-audit`.
+2. Findings, goals or a CRM or analytics export the user supplies. Profile the export first (layers.md, "Reading CRM exports", with the optional CRM profiler in tools.md if the user has it) before using any rate from an export as a baseline. If the user asks what to pull, give them the list in crm-reports.md.
+3. A company website alone: run a reduced profile and story-sync check first, or offer to run `pipeline-audit`.
 
 Also ask, if not known: the pipeline goal for the period, the team available to run experiments (roles, not names), and any constraint (budget, no outbound, regulated industry).
 

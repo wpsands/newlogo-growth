@@ -38,7 +38,7 @@ Why it should work: one sentence [third-party citation with type label].
 
 **What I would need to confirm this:** {the 2 to 3 data sources that would turn inferences into facts}
 
-Method: {link to repo or site}
+Method: {where the method is published}
 ```
 
 Rules for the teardown:
@@ -53,7 +53,7 @@ Rules for the teardown:
 
 For client work and internal planning. Markdown; the user may ask for HTML or PDF.
 
-Aim for 3,500 to 4,000 words of prose; table syntax and URLs do not count. Rough budget: coverage, summary, profile and scores 600; priorities 250; plays 1,250 (three full plays at about 400 words, plus one-liners); findings 1,250; parking lot, gaps and verify pass 350; sources as long as they need to be. If the report runs long, cut repetition between plays and findings first, then secondary branches in plays. Never cut a fact a finding or play depends on.
+Aim for 3,500 to 4,000 words of prose; table syntax and source lists do not count. Rough budget: coverage, summary, profile and scores 600; priorities 250; plays 1,250 (three full plays at about 400 words, plus one-liners); findings 1,250; parking lot, gaps and verify pass 350; sources as long as they need to be. If the report runs long, cut repetition between plays and findings first, then secondary branches in plays. Never cut a fact a finding or play depends on.
 
 ```
 # Pipeline audit: {Company}
@@ -106,6 +106,6 @@ Each `needs data` item and the export or access that would resolve it. `needs da
 Outcomes only, from the independent verifier: what was dropped, downgraded or corrected, what was re-derived from raw sources and held, and what could not be checked. Say whether the check was run by the `verifier` agent or as a separate pass in the same session.
 
 ## Sources
-Company sources: every URL and query used, with dates.
-Third-party evidence: every citation used in plays and priorities, with its type label, year and URL (the quote appears where the citation is used) (analyst, consultancy, academic, public data, vendor-own, vendor-commissioned) and the date it was checked.
+Company sources: every page and query used, with dates.
+Third-party evidence: every citation used in plays and priorities, with its type label, year and source page (the quote appears where the citation is used) (analyst, consultancy, academic, public data, vendor-own, vendor-commissioned) and the date it was checked.
 ```

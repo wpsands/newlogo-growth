@@ -34,6 +34,11 @@ RULES = [
     ("hook name", re.compile(r"\b(SessionStart|PreToolUse|PostToolUse|UserPromptSubmit)\b")),
     ("command-line option", re.compile(r"(^|\s|`)--[a-z][a-z-]+", re.M)),
     ("character code", re.compile(r"&#\d+;|&#x[0-9a-f]+;", re.I)),
+    # 0.3.2 was refused for "download, web address, or link" in files whose only
+    # candidates were the words URL and link and script names such as
+    # ai_probe.py (.py is a country domain). LinkedIn, the company, is allowed.
+    ("the word URL or link", re.compile(r"\burls?\b|\blink(s|ed|ing)?\b", re.I)),
+    ("file name that reads as a domain", re.compile(r"\b[\w-]+\.(py|sh|js|ts|rb|pl|io|me|to|so|ly)\b", re.I)),
 ]
 
 
@@ -91,6 +96,9 @@ class DirectoryTextPolicy(unittest.TestCase):
             "put it in .mcp.json",
             "pass --window-start",
             "write to hello@example.co",
+            "Every observation carries a URL",
+            "Method: {link to repo or site}",
+            "use the optional `ai_probe.py` tool",
         ]
         for line in bad:
             self.assertTrue(any(p.search(line) for _, p in RULES), line)
