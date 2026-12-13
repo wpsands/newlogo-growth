@@ -21,7 +21,7 @@ Read these before starting and follow them throughout:
 - `${CLAUDE_PLUGIN_ROOT}/method/evidence.md` (third-party evidence standard and starter library)
 - `${CLAUDE_PLUGIN_ROOT}/method/outputs.md` (teardown and full report templates)
 - `${CLAUDE_PLUGIN_ROOT}/method/crm-reports.md` (which CRM reports to ask for; read only when the user offers or asks about CRM data)
-- `${CLAUDE_PLUGIN_ROOT}/method/tools.md` (optional scripts kept outside the plugin, and the fallback for each)
+- `${CLAUDE_PLUGIN_ROOT}/method/tools.md` (optional helpers the user may have, and the fallback for each)
 
 ## Inputs
 
@@ -30,7 +30,7 @@ Collect, asking only for what is missing:
 1. **Company** name and main website. Required.
 2. **Scope**: the whole company, or one motion or business line (for example a self-serve store or an enterprise product).
 3. **Output**: teardown, full report, or both. Default to both.
-4. **Supplied data** (optional): CRM, analytics or ad exports, a sales deck, outbound samples, an earlier audit, or a connected `~~CRM` / `~~analytics` tool. Use only what the user provides in this run, and label it `supplied`. If the user offers CRM data or asks what to pull, give them the report list in crm-reports.md (four required reports, three optional, the rules for every report and the five questions for sales operations) before they export anything.
+4. **Supplied data** (optional): CRM, analytics or ad exports, a sales deck, outbound samples, an earlier audit, or a connected `~~CRM` / `~~analytics` tool. Use only what the user provides in this run, and label it `supplied`. If the user offers CRM data or asks what to pull, give them the report list in crm-reports.md (four required reports, three optional, the rules for every report and the five questions for sales operations) before they pull anything.
 5. **Context** (optional): the stated ICP, known competitors, what the user already suspects.
 
 Do not ask more than one round of questions. If the user gives only a website, proceed with public data, whole company, both outputs.
@@ -70,7 +70,7 @@ Run `evidence-researcher` on the drafted plays, or follow evidence.md directly. 
 Give each full play its test block (plays.md). In the audit, the test block is the experiment; there is no separate experiments section. For a fuller backlog with complete experiment tables and a 90-day calendar, hand off to `pipeline-experiments`.
 
 ### 9. Verify
-Run the `verifier` agent on the draft. Give it the draft, the raw captures folder and the paths of any supplied data files. Do not give it the researchers' notes or your analysis scripts. Fix everything it lists under Must fix, and fix or label everything under Should fix. Without subagents, do the same checks yourself in a separate pass, writing new checks instead of rereading the old ones. The check covers:
+Run the `verifier` agent on the draft. Give it the draft, the raw captures and any supplied data. Do not give it the researchers' notes or your analysis code. Fix everything it lists under Must fix, and fix or label everything under Should fix. Without subagents, do the same checks yourself in a separate pass, writing new checks instead of rereading the old ones. The check covers:
 - Re-open the source for each finding where possible. Drop or downgrade anything that does not hold.
 - Recheck metadata findings (tags, form settings, where buttons and forms lead) against the raw file.
 - Re-open each third-party citation and confirm the quote and year.
@@ -81,7 +81,7 @@ Run the `verifier` agent on the draft. Give it the draft, the raw captures folde
 - Check that no number is invented, and that the report still stands if `supplied` findings are removed.
 
 ### 10. Deliver
-Write the outputs from outputs.md. Save to the user's working directory as `{company-slug}-pipeline-teardown-{YYYY-MM-DD}.md` and `{company-slug}-pipeline-audit-{YYYY-MM-DD}.md` unless the user names another location. In chat, give the constraint, the top priorities and the first play, then the file paths.
+Write the outputs from outputs.md as two documents, the teardown and the full report, each titled with the company name and date, unless the user asks for something else. In chat, give the constraint, the top priorities and the first play, then say where the two documents are.
 
 ## Rules
 
