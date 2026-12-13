@@ -38,7 +38,7 @@ Why it should work: one sentence [third-party citation with type label].
 
 **What I would need to confirm this:** {the 2 to 3 data sources that would turn inferences into facts}
 
-Method: {where the method is published}
+Method: New Logo Growth pipeline audit
 ```
 
 Rules for the teardown:
@@ -100,7 +100,7 @@ One line per deferred item.
 Week 0: internal fixes that plays depend on but that are not priorities, one line each with owner and done criterion.
 
 ## What we could not see
-Each `needs data` item and the export or access that would resolve it. `needs data` findings live here, not in the findings tables.
+Each `needs data` item and the data or access that would resolve it. `needs data` findings live here, not in the findings tables.
 
 ## Verify pass
 Outcomes only, from the independent verifier: what was dropped, downgraded or corrected, what was re-derived from raw sources and held, and what could not be checked. Say whether the check was run by the `verifier` agent or as a separate pass in the same session.
