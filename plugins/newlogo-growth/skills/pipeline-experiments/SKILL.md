@@ -15,7 +15,7 @@ Turn findings into 3 to 5 experiments that each test a strategic hypothesis and 
 - `${CLAUDE_PLUGIN_ROOT}/method/plays.md` (play format: segment, personas, trigger, offer, if-then branches)
 - `${CLAUDE_PLUGIN_ROOT}/method/evidence.md` (third-party evidence standard and starter library)
 - `${CLAUDE_PLUGIN_ROOT}/method/layers.md` (for layer context)
-- `${CLAUDE_PLUGIN_ROOT}/method/tools.md` (optional scripts kept outside the plugin, and the fallback for each; read when CRM data is supplied)
+- `${CLAUDE_PLUGIN_ROOT}/method/tools.md` (optional helpers the user may have, and the fallback for each; read when CRM data is supplied)
 
 ## Inputs
 

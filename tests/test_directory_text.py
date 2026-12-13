@@ -39,6 +39,11 @@ RULES = [
     # ai_probe.py (.py is a country domain). LinkedIn, the company, is allowed.
     ("the word URL or link", re.compile(r"\burls?\b|\blink(s|ed|ing)?\b", re.I)),
     ("file name that reads as a domain", re.compile(r"\b[\w-]+\.(py|sh|js|ts|rb|pl|io|me|to|so|ly)\b", re.I)),
+    # Link fields in plugin.json are allowed only while no other text names
+    # them. 0.3.3 failed on plugin.json because the README pointed readers to
+    # the source repository and the privacy page "named on the listing".
+    ("text that names a plugin.json link field", re.compile(
+        r"source repositor|\bon the listing\b|\bprivacy (page|policy)\b|plugin\.json|scripts? kept outside", re.I)),
 ]
 
 
@@ -99,6 +104,8 @@ class DirectoryTextPolicy(unittest.TestCase):
             "Every observation carries a URL",
             "Method: {link to repo or site}",
             "use the optional `ai_probe.py` tool",
+            "The privacy page is named on the listing.",
+            "are in the `tools/` folder of the plugin's source repository",
         ]
         for line in bad:
             self.assertTrue(any(p.search(line) for _, p in RULES), line)
