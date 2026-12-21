@@ -1,8 +1,8 @@
 {
   "name": "newlogo-growth",
   "displayName": "New Logo Growth",
-  "version": "0.3.6",
-  "description": "A new-logo pipeline agent for B2B SaaS, from seed to enterprise. Audits ICP, audiences, messaging, offers, motion and measurement from the outside in, then turns each priority into a multi-step play backed by verified third-party research and ranks experiments by their effect on pipeline.",
+  "version": "0.3.7",
+  "description": "GTM and pipeline audit for B2B SaaS, from seed to enterprise. Give it a company website and get a one-page teardown, a scored report on ICP, audiences, messaging, offers, motion and measurement, and 3 to 5 plays backed by verified third-party research. Then rank the pipeline experiments to run next quarter.",
   "author": {
     "name": "Page Sands",
     "url": "https://sandsdx.com"
@@ -18,7 +18,15 @@
     "icp",
     "positioning",
     "messaging",
-    "audit"
+    "audit",
+    "gtm-audit",
+    "pipeline-audit",
+    "go-to-market",
+    "revops",
+    "sales",
+    "marketing",
+    "teardown",
+    "experiments"
   ],
   "supportUrl": "https://github.com/wpsands/newlogo-growth/issues",
   "documentationUrl": "https://github.com/wpsands/newlogo-growth/blob/main/plugins/newlogo-growth/README.md"

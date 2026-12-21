@@ -1,6 +1,6 @@
 ---
 name: pipeline-experiments
-description: Builds a short, ranked backlog of B2B SaaS pipeline experiments, each testing an ICP, audience, messaging, offer or motion hypothesis with a named pipeline metric, review date and kill rule. Use after a pipeline audit, or with the user's own findings, CRM export or goals. Triggers include "what experiments should we run", "pipeline experiment backlog", "plan next quarter's growth experiments", "90-day plan for {company}", "turn these findings into experiments", or "what would you run in your first 90 days".
+description: Ranked pipeline experiment backlog for B2B SaaS. Builds a short list of experiments, each testing an ICP, audience, messaging, offer or motion hypothesis with a named pipeline metric, review date and kill rule. Use after a pipeline audit, or with the user's own findings, CRM export or goals. Triggers include "what experiments should we run", "pipeline experiment backlog", "plan next quarter's growth experiments", "90-day plan for {company}", "turn these findings into experiments", or "what would you run in your first 90 days".
 ---
 
 # Pipeline experiments
