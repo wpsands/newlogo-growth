@@ -1,7 +1,7 @@
 ---
 name: story-sync-researcher
 description: |
-  Runs the story sync check for the messaging layer of a pipeline audit across the fixed ten surfaces, and compares the company's claims with its closest competitors. Use when the pipeline-audit skill collects evidence in parallel, or when the user asks whether a company's positioning shows up consistently where buyers look.
+  Messaging consistency across ten buyer surfaces. Runs the story sync check for the messaging layer of a pipeline audit across the fixed ten surfaces, and compares the company's claims with its closest competitors. Use when the pipeline-audit skill collects evidence in parallel, or when the user asks whether a company's positioning shows up consistently where buyers look.
 
   <example>
   Context: The pipeline-audit skill is collecting evidence.

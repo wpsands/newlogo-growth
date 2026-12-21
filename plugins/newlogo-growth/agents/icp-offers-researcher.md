@@ -1,7 +1,7 @@
 ---
 name: icp-offers-researcher
 description: |
-  Collects public evidence for the ICP, audiences and offers layers of a pipeline audit. Use when the pipeline-audit skill runs evidence collection in parallel, or when the user asks who a company really sells to, which buyers its site addresses, or what offers it makes at each buying stage.
+  Who a company really sells to and what it offers. Collects public evidence for the ICP, audiences and offers layers of a pipeline audit. Use when the pipeline-audit skill runs evidence collection in parallel, or when the user asks who a company really sells to, which buyers its site addresses, or what offers it makes at each buying stage.
 
   <example>
   Context: The pipeline-audit skill is collecting evidence for a company.

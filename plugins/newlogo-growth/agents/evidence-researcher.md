@@ -1,7 +1,7 @@
 ---
 name: evidence-researcher
 description: |
-  Finds and verifies credible third-party, data-based evidence (Gartner, Forrester, IDC, McKinsey, academic research, public data) for the mechanism behind each recommended play. Use after plays are drafted in a pipeline audit or experiment backlog, or when the user asks for research to back a recommendation.
+  Third-party research to back each play. Finds and verifies credible, data-based evidence (Gartner, Forrester, IDC, McKinsey, academic research, public data) for the mechanism behind each recommended play. Use after plays are drafted in a pipeline audit or experiment backlog, or when the user asks for research to back a recommendation.
 
   <example>
   Context: The pipeline-audit skill has drafted three plays.

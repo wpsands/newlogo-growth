@@ -1,7 +1,7 @@
 ---
 name: verifier
 description: |
-  Independently checks a drafted pipeline audit or experiment backlog before delivery. Works from the raw evidence and the draft only, without the analysis notes, and tests the method behind each number as well as the arithmetic. Use as the last step of a pipeline audit or experiment backlog, or when the user asks for a second check of a report.
+  Independent second check of a drafted audit or experiment backlog before delivery. Works from the raw evidence and the draft only, without the analysis notes, and tests the method behind each number as well as the arithmetic. Use as the last step of a pipeline audit or experiment backlog, or when the user asks for a second check of a report.
 
   <example>
   Context: The pipeline-audit skill has drafted findings, priorities and plays.

@@ -1,7 +1,7 @@
 ---
 name: motion-measurement-researcher
 description: |
-  Collects public evidence for the motion and channels layer and the measurement layer of a pipeline audit, including search footprint, partner and hiring signals, response paths, and the tracking stack read from page source. Use when the pipeline-audit skill collects evidence in parallel, or when the user asks how a company generates demand or whether it can measure pipeline by source.
+  How a company creates and measures demand. Collects public evidence for the motion and channels layer and the measurement layer of a pipeline audit, including search footprint, partner and hiring signals, response paths, and the tracking stack read from page source. Use when the pipeline-audit skill collects evidence in parallel, or when the user asks how a company generates demand or whether it can measure pipeline by source.
 
   <example>
   Context: The pipeline-audit skill is collecting evidence.

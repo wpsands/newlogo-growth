@@ -1,6 +1,6 @@
 ---
 name: pipeline-audit
-description: Audits a B2B SaaS company's pipeline system from public data, from seed to enterprise. Works top-down through ICP, audiences, messaging, offers, motion and measurement, scores each layer, ranks 3 to 5 priorities by pipeline effect, and turns each into a multi-step play (segment, personas, trigger, offer, if-then branches) backed by verified third-party research. Produces a one-page pipeline teardown and a full report. Use when the user says "audit {company or website}", "pipeline audit", "where is {company} leaking pipeline", "teardown of {company}", "GTM audit", "why isn't {company} generating pipeline", or wants a one-pager to send a hiring manager or founder.
+description: GTM and pipeline audit of any B2B SaaS company, from public data and from seed to enterprise. Works top-down through ICP, audiences, messaging, offers, motion and measurement, scores each layer, ranks 3 to 5 priorities by pipeline effect, and turns each into a multi-step play (segment, personas, trigger, offer, if-then branches) backed by verified third-party research. Produces a one-page pipeline teardown and a full report. Use when the user says "audit {company or website}", "pipeline audit", "where is {company} leaking pipeline", "teardown of {company}", "GTM audit", "why isn't {company} generating pipeline", or wants a one-pager to send a hiring manager or founder.
 ---
 
 # Pipeline audit
