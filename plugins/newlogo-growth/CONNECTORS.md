@@ -13,7 +13,7 @@ Plugin files use `~~category` placeholders for whatever tool you connect in that
 | Enrichment | `~~enrichment` | Firmographics for customers and target accounts | Clay, Apollo, ZoomInfo, Crunchbase |
 | AI visibility | `~~AI visibility` | What AI assistants say about the company for buyer questions | Ahrefs Brand Radar; Semrush AI toolkit; or an AI-answer probe the user already has |
 | Research (optional) | `~~research` | Analyst and consultancy research behind plays | Gartner, Forrester or IDC subscriptions; otherwise public summaries via web search |
-| CRM (optional) | `~~CRM` | Win rate by segment, source definitions, stage hygiene | HubSpot, Salesforce, or CSV exports. The reports to pull are listed in `method/crm-reports.md` |
+| CRM (optional) | `~~CRM` | Win rate by segment, source definitions, stage hygiene | HubSpot, Salesforce, or CSV exports. The reports to pull are listed in `method/crm-reports.md`; the user pulls them |
 | Analytics (optional) | `~~analytics` | Traffic sources, cross-domain journeys, signup to sales routing | GA4, PostHog, Amplitude, or a CSV export |
 
 Only the company website is required. Everything else improves coverage.

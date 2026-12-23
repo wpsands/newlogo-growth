@@ -16,7 +16,7 @@ Each step branches on the buyer's response. Each branch names what happens next,
 ## Rules
 
 - **Two personas at least.** Cover the person who feels the problem and the person who signs. Show how the offer changes between them. Enterprise plays add the blocker (security, procurement, legal) where the evidence shows one.
-- **Offer matched to readiness.** The first step never asks an unaware or problem-aware persona for a demo. Match the offer to the stage (layers.md, Offers): a useful diagnostic or benchmark first, a conversation second, a scoped pilot third.
+- **Offer matched to readiness.** The first step never asks an unaware or problem-aware persona for a demo. Use the first-offer table in layers.md: a useful diagnostic or benchmark first, a conversation second, a scoped pilot third.
 - **Every branch has an owner and a stage.** Use roles (SDR, AE, marketing operations, solutions engineer), never names. Use the company's stage names when known; otherwise use first meeting, opportunity, closed. Name only roles the evidence shows the company has (job posts, team pages, CRM owner roles); if a play needs a role that is not visible, say so in Prerequisites.
 - **A silent branch.** Say what happens when nobody responds, and when the play stops contacting the account.
 - **Evidence for the mechanism.** Each play carries at least one third-party, data-based citation for why its mechanism works (for example how buyers research, how response speed affects qualification, how many people sign off), following evidence.md. The citation supports the mechanism. It never stands in for the company's own baseline, and it never becomes a promised lift.
