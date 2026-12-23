@@ -48,6 +48,10 @@ RULES = [
     # Link fields in plugin.json are allowed only while no other text names
     # them. 0.3.3 failed on plugin.json because the README pointed readers to
     # the source repository and the privacy page "named on the listing".
+    # 0.3.10 was refused as an update to a live plugin: no code blocks, and
+    # no other text may name a link field such as the homepage.
+    ("code block", re.compile(r"^\s*(```|~~~)")),
+    ("the word homepage", re.compile(r"\bhomepages?\b", re.I)),
     ("text that names a plugin.json link field", re.compile(
         r"source repositor|\bon the listing\b|\bprivacy (page|policy)\b|plugin\.json|scripts? kept outside", re.I)),
 ]
@@ -123,6 +127,8 @@ class DirectoryTextPolicy(unittest.TestCase):
             "Method: {link to repo or site}",
             "use the optional `ai_probe.py` tool",
             "The privacy page is named on the listing.",
+            "```",
+            "Read the homepage title tag",
             "are in the `tools/` folder of the plugin's source repository",
         ]
         for line in bad:

@@ -16,7 +16,7 @@ Each step branches on the buyer's response. Each branch names what happens next,
 ## Rules
 
 - **Two personas at least.** Cover the person who feels the problem and the person who signs. Show how the offer changes between them. Enterprise plays add the blocker (security, procurement, legal) where the evidence shows one.
-- **Offer matched to readiness.** The first step never asks an unaware or problem-aware persona for a demo. Use the offer ladder in layers.md: a useful diagnostic or benchmark first, a conversation second, a scoped pilot third.
+- **Offer matched to readiness.** The first step never asks an unaware or problem-aware persona for a demo. Match the offer to the stage (layers.md, Offers): a useful diagnostic or benchmark first, a conversation second, a scoped pilot third.
 - **Every branch has an owner and a stage.** Use roles (SDR, AE, marketing operations, solutions engineer), never names. Use the company's stage names when known; otherwise use first meeting, opportunity, closed. Name only roles the evidence shows the company has (job posts, team pages, CRM owner roles); if a play needs a role that is not visible, say so in Prerequisites.
 - **A silent branch.** Say what happens when nobody responds, and when the play stops contacting the account.
 - **Evidence for the mechanism.** Each play carries at least one third-party, data-based citation for why its mechanism works (for example how buyers research, how response speed affects qualification, how many people sign off), following evidence.md. The citation supports the mechanism. It never stands in for the company's own baseline, and it never becomes a promised lift.
@@ -36,30 +36,30 @@ A fix blocks a play only when the play's metric cannot be read without it. When 
 
 ## Play format
 
-```
-### Play {n}. {Name}
-Acts on: {finding IDs} · Priority: {n} · Shape: {shape, and why this one}
-Segment: {ICP segment, list-able} · Trigger: {event or signal and where it is visible}
-Personas: {persona A, who feels the problem} · {persona B, who signs} · {blocker, if any}
+The template is the quoted text below. Leave out the quote marks.
 
-Step 1. {Persona A} gets {offer} through {channel}. Owner {role}.
-  If they {engage, e.g. open the diagnostic and reply}, then {next step}, owner {role}, stage {stage}.
-  If no response in {n} days, then {fallback offer or channel}, owner {role}.
-  If {persona B} engages first, then {step that switches to the signer's offer}.
-Step 2. {Persona B} gets {offer suited to the signer} ...
-  If ..., then ...
-Step 3. ...
-Exit. {Meeting booked, opportunity created, or disqualified because ...}
-Stops when. {Contact limit, time limit, or signal that ends the play}
-
-Why it should work: {one or two sentences on the mechanism} [{evidence ID or citation}]
-Hypothesis: If {segment} gets {offer}, then {metric} moves within {window}, because {finding}.
-Metric: {one pipeline metric} · Baseline: {rate and counts from the window, or unknown and what would give it} · Leading indicator: {what moves early}
-Volume: {n} in the play, {n} held out · low case {n} outcomes per group in {window} · {readable | pilot only, and why}
-Capacity: {role}: {hours or units per week}; {role}: {..} · displaces {what}
-Expected lift: low {..} / mid {..} / high {..}, or qualitative bands if no baseline · Prerequisites: {fixes or data needed first}
-Owner: {role} · Review: week {n} ({basis}) · Kill rule: {result that stops it} · Scale rule: {result that earns more investment}
-```
+> ### Play {n}. {Name}
+> Acts on: {finding IDs} · Priority: {n} · Shape: {shape, and why this one}
+> Segment: {ICP segment, list-able} · Trigger: {event or signal and where it is visible}
+> Personas: {persona A, who feels the problem} · {persona B, who signs} · {blocker, if any}
+>
+> Step 1. {Persona A} gets {offer} through {channel}. Owner {role}.
+>   If they {engage, e.g. open the diagnostic and reply}, then {next step}, owner {role}, stage {stage}.
+>   If no response in {n} days, then {fallback offer or channel}, owner {role}.
+>   If {persona B} engages first, then {step that switches to the signer's offer}.
+> Step 2. {Persona B} gets {offer suited to the signer} ...
+>   If ..., then ...
+> Step 3. ...
+> Exit. {Meeting booked, opportunity created, or disqualified because ...}
+> Stops when. {Contact limit, time limit, or signal that ends the play}
+>
+> Why it should work: {one or two sentences on the mechanism} [{evidence ID or citation}]
+> Hypothesis: If {segment} gets {offer}, then {metric} moves within {window}, because {finding}.
+> Metric: {one pipeline metric} · Baseline: {rate and counts from the window, or unknown and what would give it} · Leading indicator: {what moves early}
+> Volume: {n} in the play, {n} held out · low case {n} outcomes per group in {window} · {readable | pilot only, and why}
+> Capacity: {role}: {hours or units per week}; {role}: {..} · displaces {what}
+> Expected lift: low {..} / mid {..} / high {..}, or qualitative bands if no baseline · Prerequisites: {fixes or data needed first}
+> Owner: {role} · Review: week {n} ({basis}) · Kill rule: {result that stops it} · Scale rule: {result that earns more investment}
 
 Keep a full play to about 400 words including the test block. Two or three steps are usually enough; add a step only when the buyer's readiness changes.
 

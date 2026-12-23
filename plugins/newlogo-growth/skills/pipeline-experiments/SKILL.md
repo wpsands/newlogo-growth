@@ -15,13 +15,14 @@ Turn findings into 3 to 5 experiments that each test a strategic hypothesis and 
 - `${CLAUDE_PLUGIN_ROOT}/method/plays.md` (play format: segment, personas, trigger, offer, if-then branches)
 - `${CLAUDE_PLUGIN_ROOT}/method/evidence.md` (third-party evidence standard and starter library)
 - `${CLAUDE_PLUGIN_ROOT}/method/layers.md` (for layer context)
-- `${CLAUDE_PLUGIN_ROOT}/method/tools.md` (optional helpers the user may have, and the fallback for each; read when CRM data is supplied)
+- `${CLAUDE_PLUGIN_ROOT}/method/outputs.md` (only for the 90-day table)
+- `${CLAUDE_PLUGIN_ROOT}/method/crm-reports.md` (only when the user offers or asks about CRM data)
 
 ## Inputs
 
 Use whichever exist, in this order of preference:
 1. A pipeline audit from this conversation or a file produced by `pipeline-audit`.
-2. Findings, goals or a CRM or analytics export the user supplies. Profile the export first (layers.md, "Reading CRM exports", with the optional CRM profiler in tools.md if the user has it) before using any rate from an export as a baseline. If the user asks what to pull, give them the list in crm-reports.md.
+2. Findings, goals or a CRM or analytics export the user supplies. Profile the export first (layers.md, "Reading CRM exports", with a CRM profiler if the user has one) before using any rate from an export as a baseline. If the user asks what to pull, give them the list in crm-reports.md.
 3. A company website alone: run a reduced profile and story-sync check first, or offer to run `pipeline-audit`.
 
 Also ask, if not known: the pipeline goal for the period, the team available to run experiments (roles, not names), and any constraint (budget, no outbound, regulated industry).
@@ -40,20 +41,20 @@ Also ask, if not known: the pipeline goal for the period, the team available to 
 
 ## Output
 
-Markdown, saved as `{company-slug}-pipeline-experiments-{YYYY-MM-DD}.md` unless the user names another location:
+Markdown, saved as `{company-slug}-pipeline-experiments-{YYYY-MM-DD}.md` unless the user names another location.
 
-```
-# Pipeline experiments: {Company}
-{date} · based on {audit file or inputs}
+The template is the quoted text below. Leave out the quote marks.
 
-## Constraint
-## Plays
-## Experiments (ranked)
-## 90-day calendar
-## Parking lot
-## Prerequisites and data needed
-## Sources and third-party evidence
-```
+> # Pipeline experiments: {Company}
+> {date} · based on {audit file or inputs}
+>
+> ## Constraint
+> ## Plays
+> ## Experiments (ranked)
+> ## 90-day calendar
+> ## Parking lot
+> ## Prerequisites and data needed
+> ## Sources and third-party evidence
 
 For a hiring-manager or public context, also offer the three-row "first 90 days" table from the one-page teardown in outputs.md.
 

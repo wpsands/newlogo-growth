@@ -23,7 +23,6 @@ Both follow the method in [`method/`](method/):
 - [`evidence.md`](method/evidence.md): the third-party evidence standard and a starter library of verified sources
 - [`outputs.md`](method/outputs.md): report and teardown templates
 - [`crm-reports.md`](method/crm-reports.md): which CRM reports to pull, with fields and filters, if you want to add your own data
-- [`tools.md`](method/tools.md): two optional helpers you may have, and what the plugin does without them
 
 ## Agents
 
@@ -35,7 +34,7 @@ Only a company website is required. Connect SEO, enrichment, AI-visibility, CRM 
 
 ## Optional tools
 
-The plugin contains no scripts. If you already have an AI-answer probe or a CRM profiler, the plugin can use it; it asks first and works without either. [`method/tools.md`](method/tools.md) gives the fallback for each.
+The plugin contains no scripts. If you already have an AI-answer probe or a CRM profiler, the plugin can use it; it asks first and works without either.
 
 ## Privacy
 

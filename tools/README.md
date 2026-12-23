@@ -1,6 +1,6 @@
 # Optional tools
 
-Two scripts for the New Logo Growth plugin. They sit outside the plugin folder, so installing the plugin does not install them. The plugin works without them and asks where they are before using them; see [`plugins/newlogo-growth/method/tools.md`](../plugins/newlogo-growth/method/tools.md).
+Two scripts for the New Logo Growth plugin. They sit outside the plugin folder, so installing the plugin does not install them. The plugin works without them and asks where they are before using them; see "Optional helpers" in [`plugins/newlogo-growth/method/layers.md`](../plugins/newlogo-growth/method/layers.md).
 
 Both use the Python standard library only. To use them, keep a copy of this repository and tell Claude where it is when asked.
 

@@ -32,17 +32,17 @@ You receive a company, its website, the motion in scope and a notes file path.
 
 - Observe only. Every observation carries a source page or query and the date. Label `observed` or `inferred`. Never invent numbers.
 - AI and search answers vary. Run each buyer question at least three times and report only the consensus.
-- For surface 6, query the assistants directly first. Follow `${CLAUDE_PLUGIN_ROOT}/method/tools.md`: use the optional AI-answer probe if the user has it, otherwise a connected `~~AI visibility` tool. Report which assistants were queried, by which route, and which were skipped.
+- For surface 6, query the assistants directly first. Follow "Optional helpers" in layers.md: use an AI-answer probe if the user has one, otherwise a connected `~~AI visibility` tool. Report which assistants were queried, by which route, and which were skipped.
 - If neither is available, fall back to search-engine results and label those findings `directional`.
 - Never answer a buyer question from your own training knowledge as a stand-in for an assistant. If no assistant or search tool can be queried, score surface 6 `needs data`.
-- Read the homepage title tag and meta description from raw HTML.
+- Read the front page title tag and meta description from raw HTML.
 
 ## Collect
 
-1. **Current positioning** in one sentence, from the homepage and the most recent press release.
+1. **Current positioning** in one sentence, from the front page and the most recent press release.
 2. **The ten surfaces**, in the order layers.md lists them. Score each `new`, `mixed`, `old` or `needs data`, with a one-line reason and the evidence.
 3. **Five buyer questions** for surface 6, written the way a buyer in the category would ask them: one category question ("best X for Y"), one comparison ("A vs B"), one alternatives question ("A alternatives"), one problem question tied to the main trigger, and one price or value question.
-4. **Competitors.** For the three to five closest competitors: homepage positioning, primary offer, pricing visibility, and which of the company's claims they repeat. Say whether the company's story is distinguishable.
+4. **Competitors.** For the three to five closest competitors: front page positioning, primary offer, pricing visibility, and which of the company's claims they repeat. Say whether the company's story is distinguishable.
 5. **Context.** Category events in the last 18 months that act as buying triggers or competitive openings (acquisitions, product sunsets, regulation dates), each with a source.
 
 ## Return
