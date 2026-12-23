@@ -9,7 +9,7 @@ Audit in this order. Each layer depends on the ones above it. Score each layer 0
 **Question:** Does the company aim at the accounts that actually buy and win, defined tightly enough to build a list from?
 
 **Outside-in checks**
-- Compare the stated ICP (homepage, pricing page, about page, job posts) with the evidence of who buys: logos, case studies, review-site reviewer profiles, integrations, and customer job titles in testimonials.
+- Compare the stated ICP (front page, pricing page, about page, job posts) with the evidence of who buys: logos, case studies, review-site reviewer profiles, integrations, and customer job titles in testimonials.
 - Use `~~enrichment` to firmographic-profile 10 to 20 visible customers (industry, size, region, tech stack). Note where they cluster and where the stated ICP is wider than that cluster.
 - Look for situational fit, not only firmographics: what has to be true or have just happened for an account to buy (a new regulation, a security incident, a funding round, a new executive, a migration, a tool being sunset).
 - Check whether the ICP could produce a named-account list. "Mid-market companies that care about security" cannot; "US healthcare providers with 500 to 5,000 employees running a certificate inventory in spreadsheets" can.
@@ -51,17 +51,17 @@ Audit in this order. Each layer depends on the ones above it. Score each layer 0
 
 **Outside-in checks: the story sync check**
 
-First write the current positioning in one sentence, from the homepage and the most recent press release. Then score each of these ten surfaces `new` (current positioning), `mixed`, or `old` (a previous story still runs). Always use these ten, in this order, so story sync compares across companies and across reruns. A surface that cannot be checked is scored `needs data` and left out of the denominator, and the report says which.
+First write the current positioning in one sentence, from the front page and the most recent press release. Then score each of these ten surfaces `new` (current positioning), `mixed`, or `old` (a previous story still runs). Always use these ten, in this order, so story sync compares across companies and across reruns. A surface that cannot be checked is scored `needs data` and left out of the denominator, and the report says which.
 
 Company-owned (5):
-1. Homepage, including its title tag and meta description, which search results and AI answers often quote (`~~web scraper`)
+1. Front page, including its title tag and meta description, which search results and AI answers often quote (`~~web scraper`)
 2. The main product or pricing page for the motion being audited
 3. Press releases and newsroom, last six months
 4. LinkedIn company page tagline and about text
 5. Paid search ads and their landing pages (`~~SEO tool` paid research, or the Google Ads Transparency Center)
 
 Third-party (5):
-6. AI and search answers to five buyer questions in the category (the optional AI-answer probe or `~~AI visibility`; see tools.md). Run each prompt 3+ times; report consensus only. Search-engine results alone are `directional`.
+6. AI and search answers to five buyer questions in the category (an AI-answer probe if the user has one, or `~~AI visibility`; see "Optional helpers" below). Run each prompt 3+ times; report consensus only. Search-engine results alone are `directional`.
 7. Review sites: G2, Gartner Peer Insights or TrustRadius, whichever the category uses; category placement and recent review language
 8. Comparison and "alternatives" pages that rank for the company's name or category, including competitors' own comparison pages
 9. Wikipedia and Crunchbase
@@ -73,7 +73,9 @@ A `mixed` surface counts as zero in the rate. Report the number of mixed surface
 
 Report the **story sync rate** as `x of 10`, then owned `x of 5` and third-party `x of 5`. The gap between owned and third-party is usually the most useful number, because third-party surfaces are where buyers form shortlists.
 
-AI-answer probes: prefer direct queries to the assistants buyers use (ChatGPT, Perplexity, Gemini, Claude). If only search-engine AI overviews are available, say so at the top of the output and label those findings `directional`.
+AI-answer probes: prefer direct queries to the assistants buyers use (ChatGPT, Perplexity, Gemini, Claude). If only search-engine AI overviews are available, say so at the top of the output and label those findings `directional`. Never answer a buyer question from your own training knowledge as a stand-in for an assistant. If nothing can be queried, score the surface `needs data`.
+
+**Optional helpers.** Some users have their own AI-answer probe or CRM profiler. Neither is part of the plugin and every check works without them. If one would help and the user has not mentioned it, ask once, and do not look for one on your own. Follow the user's instructions for running it, ask before the first run, and use only the assistants the user chose. For the AI-answer probe, give it the company name, its other names, three to five competitors, the five buyer questions and three runs. If the user has no helper, use the fallback and say so in the coverage line. A CRM profile holds client data: keep it with the run's notes, never in a public document.
 
 **Also check**
 - Can a buyer tell within 10 seconds what the company does, for whom, and why now?
@@ -82,7 +84,7 @@ AI-answer probes: prefer direct queries to the assistants buyers use (ChatGPT, P
 - Competitive framing: what the 3 to 5 closest competitors claim, and whether this company's story is distinguishable from theirs.
 
 **Common failures**
-- Repositioning lag: new story on the homepage, old story in AI answers, review sites, ads and outbound.
+- Repositioning lag: new story on the front page, old story in AI answers, review sites, ads and outbound.
 - Feature lists in place of a problem the audience recognizes.
 - Proof that is generic ("trusted by leading companies").
 
@@ -200,7 +202,7 @@ Most users run this plugin with a company website and nothing else. Before marki
 
 A public signal is `observed` for what it shows and `inferred` for what it implies about the account. Never present it as the company's internal data.
 
-**What changed in the last 12 months.** A single snapshot cannot show direction. Where a web archive is reachable, compare the current homepage, main product page and pricing page with versions from about 6 and 12 months ago: positioning line, named segments, calls to action, pricing. Add dated press releases, leadership changes and the change in open go-to-market roles. Report what moved and when; a recent change explains lag on third-party surfaces and tells the reader which findings the company may already be working on.
+**What changed in the last 12 months.** A single snapshot cannot show direction. Where a web archive is reachable, compare the current front page, main product page and pricing page with versions from about 6 and 12 months ago: positioning line, named segments, calls to action, pricing. Add dated press releases, leadership changes and the change in open go-to-market roles. Report what moved and when; a recent change explains lag on third-party surfaces and tells the reader which findings the company may already be working on.
 
 **When enrichment is unavailable.** Profile 10 to 20 named customers from public pages instead: each customer's own site and about page for industry and region, careers pages or public filings for a size band, and case-study text for the role that bought. Record the source for each field, label the result `inferred`, and state how many customers could be profiled.
 
@@ -212,9 +214,9 @@ CRM, analytics or ad exports, sales decks and earlier audits are optional. Use t
 
 Which reports to ask for, with fields and filters, is in crm-reports.md. Hand that list to the user when they offer CRM data.
 
-Profile the exports first, with the optional CRM profiler if the user has it, or by working through the checks below yourself (tools.md). The profile gives the inventory, the reconciliation between files, outcomes by quarter, the definition break and analysis window, the standard cuts with counts and intervals, the loss mix, buyer-role and stage tables, and open pipeline. Use its tables as the source for `supplied` findings, add further cuts only inside its window, and keep its output with the run's notes. Leave out teams outside the audit's scope, and use the start date sales operations gives if it marks a change in practice better than the data does.
+Profile the exports first, with the optional CRM profiler if the user has it, or by working through the checks below yourself. The profile gives the inventory, the reconciliation between files, outcomes by quarter, the definition break and analysis window, the standard cuts with counts and intervals, the loss mix, buyer-role and stage tables, and open pipeline. Use its tables as the source for `supplied` findings, add further cuts only inside its window, and keep its output with the run's notes. Leave out teams outside the audit's scope, and use the start date sales operations gives if it marks a change in practice better than the data does.
 
-The tool covers the checks below. Read them anyway: they say what each table is for and what to do when a check fails. A rate that skips them is not ready for a finding.
+A CRM profiler may cover the checks below. Read them anyway: they say what each table is for and what to do when a check fails. A rate that skips them is not ready for a finding.
 
 1. **Check the exports against each other.** Count records, join on the opportunity ID, and compare totals (won count, won value) across exports. Exports usually carry different filters. Never combine figures from two exports in one comparison unless their totals reconcile, or state the difference next to the comparison.
 2. **Read each report's filters before calling a field or record set a problem.** Before saying records should leave a denominator, check whether the report already excludes them. Before saying two fields disagree, test whether a third field explains the difference (for example, a source bucket that changes when a BDR-transfer flag is set). Report only the residue the rule does not explain.
@@ -240,7 +242,7 @@ Score each layer against the anchors below. The score must follow from the findi
 | 3 | Strong. Use as a base for plays. | Only P3 findings or none, and at least one observed strength cited. |
 
 Two cases come up often. Neither is P1 by default; each has to be earned from this company's evidence.
-- **ICP too broad to list.** A stated ICP that no one could build an account list from ("revenue teams", "companies big and small"). It is P1 only when there is also evidence that the breadth costs pipeline: customers or wins that cluster in a narrower set than the stated ICP, outbound or ads aimed at the broad set, or segment win rates that differ. A broad homepage line with a tight segment visible in case studies, job posts and campaigns is P2 or P3.
+- **ICP too broad to list.** A stated ICP that no one could build an account list from ("revenue teams", "companies big and small"). It is P1 only when there is also evidence that the breadth costs pipeline: customers or wins that cluster in a narrower set than the stated ICP, outbound or ads aimed at the broad set, or segment win rates that differ. A broad front page line with a tight segment visible in case studies, job posts and campaigns is P2 or P3.
 - **Offers with a missing middle.** Plenty of content at the top, then only "book a demo". It is P1 only when the search for a middle offer was thorough (site, resource library, ads, partner pages, product tours, calculators, community) and came up empty, and the motion needs one (layer 4 table). A self-serve trial, tour or diagnostic that exists but is hard to find is a different finding.
 
 When both of these are the top findings, check the other four layers again before naming them the constraint, and say in the summary what evidence would have pointed elsewhere.
