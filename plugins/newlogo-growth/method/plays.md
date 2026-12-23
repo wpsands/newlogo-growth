@@ -47,18 +47,18 @@ The template is the quoted text below. Leave out the quote marks.
 >   If they {engage, e.g. open the diagnostic and reply}, then {next step}, owner {role}, stage {stage}.
 >   If no response in {n} days, then {fallback offer or channel}, owner {role}.
 >   If {persona B} engages first, then {step that switches to the signer's offer}.
-> Step 2. {Persona B} gets {offer suited to the signer} ...
->   If ..., then ...
-> Step 3. ...
-> Exit. {Meeting booked, opportunity created, or disqualified because ...}
+> Step 2. {Persona B} gets {offer suited to the signer} through {channel}. Owner {role}.
+>   {The same three branches as step 1}
+> Step 3. {Next step, if the play needs one}
+> Exit. {Meeting booked, opportunity created, or disqualified, with the reason}
 > Stops when. {Contact limit, time limit, or signal that ends the play}
 >
-> Why it should work: {one or two sentences on the mechanism} [{evidence ID or citation}]
+> Why it should work: {one or two sentences on the mechanism} ({evidence ID or citation})
 > Hypothesis: If {segment} gets {offer}, then {metric} moves within {window}, because {finding}.
 > Metric: {one pipeline metric} · Baseline: {rate and counts from the window, or unknown and what would give it} · Leading indicator: {what moves early}
 > Volume: {n} in the play, {n} held out · low case {n} outcomes per group in {window} · {readable | pilot only, and why}
-> Capacity: {role}: {hours or units per week}; {role}: {..} · displaces {what}
-> Expected lift: low {..} / mid {..} / high {..}, or qualitative bands if no baseline · Prerequisites: {fixes or data needed first}
+> Capacity: {role}: {hours or units per week}; {second role}: {hours or units per week} · displaces {what}
+> Expected lift: low {value}, mid {value}, high {value}, or qualitative bands if no baseline · Prerequisites: {fixes or data needed first}
 > Owner: {role} · Review: week {n} ({basis}) · Kill rule: {result that stops it} · Scale rule: {result that earns more investment}
 
 Keep a full play to about 400 words including the test block. Two or three steps are usually enough; add a step only when the buyer's readiness changes.
