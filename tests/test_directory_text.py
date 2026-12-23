@@ -24,6 +24,14 @@ LINK_FIELDS = {"url", "homepage", "repository", "privacyPolicyUrl", "supportUrl"
 SKIP_FILES = {"LICENSE"}
 ALLOWED_VARIABLES = {"${CLAUDE_PLUGIN_ROOT}"}
 IMAGE_TYPES = (".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".ico", ".woff", ".woff2", ".ttf", ".otf")
+# Web addresses in the live version. 0.3.12 was refused for adding a new one.
+LIVE_ADDRESSES = {
+    "https://sandsdx.com",
+    "https://newlogogrowth.ai",
+    "https://github.com/wpsands/newlogo-growth",
+    "https://github.com/wpsands/newlogo-growth/issues",
+    "https://github.com/wpsands/newlogo-growth/blob/main/plugins/newlogo-growth/README.md",
+}
 # Images and fonts in the version now live in the directory (0.3.6), by SHA-256.
 LIVE_IMAGES = {
     os.path.join(".claude-plugin", "icon.png"): "3244e147404c0b4c8633dab877a5a86fc8c12ffb2f9aebf1931a574ad9116fcc",
@@ -100,6 +108,11 @@ class DirectoryTextPolicy(unittest.TestCase):
     def test_no_flagged_text(self):
         found = findings()
         self.assertEqual(found, [], "\n" + "\n".join(found))
+
+    def test_no_new_web_addresses(self):
+        with open(os.path.join(PLUGIN, ".claude-plugin", "plugin.json"), encoding="utf-8") as f:
+            found = set(re.findall(r'https?://[^"\s]+', f.read()))
+        self.assertEqual(found - LIVE_ADDRESSES, set())
 
     def test_images_match_the_live_version(self):
         # An update may not move, change, add or remove an image or font.
