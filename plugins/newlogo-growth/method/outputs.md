@@ -21,15 +21,15 @@ The template is the quoted text below. Leave out the quote marks.
 > **The constraint.** One or two sentences: the upstream layer that limits pipeline most, and the evidence.
 >
 > **What I found** (3 findings, one line each, each with its source)
-> 1. {ICP / audience / messaging / offer finding} [source]
-> 2. ...
-> 3. ...
+> 1. {ICP / audience / messaging / offer finding} (source)
+> 2. {second finding} (source)
+> 3. {third finding} (source)
 >
-> **Story sync:** {x} of 10 buyer-facing surfaces tell the current story (owned {x} of 5, third-party {x} of 5). Biggest gap: {surface}.
+> **Story sync.** {x} of 10 buyer-facing surfaces tell the current story (owned {x} of 5, third-party {x} of 5). Biggest gap: {surface}.
 >
 > **The play I would run first**
 > Segment · trigger · personas, then three or four "if this, then that" lines from the plays file, ending in the metric and the kill rule.
-> Why it should work: one sentence [third-party citation with type label].
+> Why it should work: one sentence (third-party citation with type label).
 >
 > **What I would run in the first 90 days**
 > | # | Play or experiment | Pipeline metric | Review |
@@ -37,7 +37,7 @@ The template is the quoted text below. Leave out the quote marks.
 > | 2 | | | |
 > | 3 | | | |
 >
-> **What I would need to confirm this:** {the 2 to 3 data sources that would turn inferences into facts}
+> **What I would need to confirm this.** {the 2 to 3 data sources that would turn inferences into facts}
 >
 > Method: New Logo Growth, a free pipeline audit by SandsDX
 
@@ -82,7 +82,7 @@ The template is the quoted text below. Leave out the quote marks.
 > For each of the 3 to 5 priorities:
 > ### {n}. {Root cause, stated plainly}
 > - Findings: {IDs}
-> - Pipeline effect: {metric} · Size: {accounts, deals or value touched, with counts, or "not sized"} · Impact {1–5} · Effort {S/M/L}
+> - Pipeline effect: {metric} · Size: {accounts, deals or value touched, with counts, or "not sized"} · Impact {1–5} · Effort {S, M or L}
 > - Play: {play name, below}
 > - Depends on: {other priority, or none}
 >
