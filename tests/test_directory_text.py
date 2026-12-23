@@ -11,6 +11,7 @@ pass this test.
 Run from the repository root:
   python3 tests/test_directory_text.py
 """
+import hashlib
 import json
 import os
 import re
@@ -22,6 +23,11 @@ PLUGIN = os.path.join(os.path.dirname(HERE), "plugins", "newlogo-growth")
 LINK_FIELDS = {"url", "homepage", "repository", "privacyPolicyUrl", "supportUrl", "documentationUrl"}
 SKIP_FILES = {"LICENSE"}
 ALLOWED_VARIABLES = {"${CLAUDE_PLUGIN_ROOT}"}
+IMAGE_TYPES = (".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp", ".ico", ".woff", ".woff2", ".ttf", ".otf")
+# Images and fonts in the version now live in the directory (0.3.6), by SHA-256.
+LIVE_IMAGES = {
+    os.path.join(".claude-plugin", "icon.png"): "3244e147404c0b4c8633dab877a5a86fc8c12ffb2f9aebf1931a574ad9116fcc",
+}
 
 RULES = [
     ("web address", re.compile(r"https?://|www\.", re.I)),
@@ -90,6 +96,18 @@ class DirectoryTextPolicy(unittest.TestCase):
     def test_no_flagged_text(self):
         found = findings()
         self.assertEqual(found, [], "\n" + "\n".join(found))
+
+    def test_images_match_the_live_version(self):
+        # An update may not move, change, add or remove an image or font.
+        # 0.3.8 was refused for moving the icon out of .claude-plugin/.
+        found = {}
+        for root, _, files in os.walk(PLUGIN):
+            for name in files:
+                if name.lower().endswith(IMAGE_TYPES):
+                    path = os.path.join(root, name)
+                    with open(path, "rb") as f:
+                        found[os.path.relpath(path, PLUGIN)] = hashlib.sha256(f.read()).hexdigest()
+        self.assertEqual(found, LIVE_IMAGES)
 
     def test_rules_catch_known_bad_text(self):
         bad = [
