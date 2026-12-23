@@ -1,8 +1,10 @@
 # New Logo Growth
 
-A Claude Code plugin for new-logo pipeline in B2B SaaS. It audits a company's pipeline system from public data, scores ICP, audiences, messaging, offers, motion and measurement, and turns each priority into a play backed by verified third-party research, with experiments ranked by their effect on pipeline.
+New Logo Growth is a free, open-source Claude Code plugin by [SandsDX](https://sandsdx.com/new-logo-growth/?utm_source=github&utm_medium=referral&utm_campaign=readme-intro) for new-logo pipeline in B2B SaaS. It audits a company's pipeline system from public data, scores ICP, audiences, messaging, offers, motion and measurement, and turns each priority into a play backed by verified third-party research, with experiments ranked by their effect on pipeline.
 
-Site: [newlogogrowth.ai](https://newlogogrowth.ai)
+The plugin needs only a company website. For a closer look inside your own company, the SandsDX [Gap Map](https://sandsdx.com/engagements/?utm_source=github&utm_medium=referral&utm_campaign=readme-gap-map#gap-map) is a two-week investigation of one priority buyer across message, targeting, sales motion and measurement.
+
+Product site: [newlogogrowth.ai](https://newlogogrowth.ai)
 
 ## Install
 

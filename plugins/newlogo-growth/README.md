@@ -1,6 +1,6 @@
 # New Logo Growth
 
-A Claude Code plugin for new-logo pipeline in B2B SaaS. It audits a company's pipeline system and ranks the few experiments most likely to grow it. It covers companies from seed to enterprise.
+New Logo Growth is a free, open-source Claude Code plugin by SandsDX for new-logo pipeline in B2B SaaS. It audits a company's pipeline system and ranks the few experiments most likely to grow it. It covers companies from seed to enterprise.
 
 It works top-down. ICP, audiences, messaging and offers come first; channels are chosen last, as a consequence. Every finding cites its evidence. Every priority becomes a play: a segment, a trigger, two or more personas, and "if this, then that" steps that match the offer to each persona's readiness. Every play cites verified third-party research (analyst, consultancy, academic or public data) for why its mechanism works, and every experiment names the pipeline number it should move, a review date and a kill rule. A/B tests and landing-page tweaks rank low unless a page is blocking a pipeline play.
 

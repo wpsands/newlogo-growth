@@ -38,7 +38,7 @@ Why it should work: one sentence [third-party citation with type label].
 
 **What I would need to confirm this:** {the 2 to 3 data sources that would turn inferences into facts}
 
-Method: New Logo Growth pipeline audit
+Method: New Logo Growth, a free pipeline audit by SandsDX
 ```
 
 Rules for the teardown:
@@ -108,4 +108,6 @@ Outcomes only, from the independent verifier: what was dropped, downgraded or co
 ## Sources
 Company sources: every page and query used, with dates.
 Third-party evidence: every citation used in plays and priorities, with its type label, year and source page (the quote appears where the citation is used) (analyst, consultancy, academic, public data, vendor-own, vendor-commissioned) and the date it was checked.
+
+Method: New Logo Growth, a free pipeline audit by SandsDX
 ```
