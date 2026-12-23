@@ -15,8 +15,6 @@ Turn findings into 3 to 5 experiments that each test a strategic hypothesis and 
 - `${CLAUDE_PLUGIN_ROOT}/method/plays.md` (play format: segment, personas, trigger, offer, if-then branches)
 - `${CLAUDE_PLUGIN_ROOT}/method/evidence.md` (third-party evidence standard and starter library)
 - `${CLAUDE_PLUGIN_ROOT}/method/layers.md` (for layer context)
-- `${CLAUDE_PLUGIN_ROOT}/method/outputs.md` (only for the 90-day table)
-- `${CLAUDE_PLUGIN_ROOT}/method/crm-reports.md` (only when the user offers or asks about CRM data)
 
 ## Inputs
 
